@@ -4,3 +4,6 @@ openpyxl
 geopandas
 matplotlib
 jupyter
+shapely
+scikit-learn
+python-calamine

@@ -1,0 +1,9 @@
+lower_cost,replacement,parcels,units_before
+False,larger multifamily,6,95
+False,single-family home,132,297
+False,smaller multifamily,54,390
+False,vacant / non-residential,26,166
+True,larger multifamily,42,341
+True,single-family home,288,622
+True,smaller multifamily,47,532
+True,vacant / non-residential,108,417
