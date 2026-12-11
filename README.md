@@ -24,8 +24,8 @@ County, is the main work still ahead.
 ## Team
 
 - Kyle
-- _Teammate 2_
-- _Teammate 3_
+- Khushi
+- Meru
 
 ## Repository layout
 
